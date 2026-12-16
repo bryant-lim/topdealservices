@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import WhatsAppCta from '../components/WhatsAppCta.astro';
+const more = 'https://www.celcom.com.my/personal/roaming/postpaid';
+---
+<Base title="Roaming Packages" heading="2x more Internet with Celcom Passport™" sub="Stay connected and never run out of data">
+  <section>
+    <div class="wrap">
+      <img src="/images/home_company3_pic10.jpg" alt="Celcom Passport" style="margin-bottom:24px" />
+      <h2>Roaming Rates for Singapore</h2>
+      <p>Network Operator: M1 | Starhub</p>
+      <div class="grid g2">
+        <div class="card">
+          <h4>Voice</h4>
+          <table><thead><tr><th></th><th>Price/min</th></tr></thead><tbody>
+            <tr><td>Dial Out in selected country</td><td>RM 1.60</td></tr>
+            <tr><td>Dial Out to Malaysia</td><td>RM 3.30</td></tr>
+            <tr><td>Dial Out to other countries</td><td>RM 5.45</td></tr>
+            <tr><td>Receiving from all networks</td><td>RM 1.70</td></tr>
+          </tbody></table>
+        </div>
+        <div class="card">
+          <h4>Roam Saver Country — Visiting Singapore</h4>
+          <table><thead><tr><th>Calling</th><th>Price/min</th></tr></thead><tbody>
+            <tr><td>To Malaysia</td><td>RM 1.00</td></tr>
+            <tr><td>To other countries</td><td>RM 2.10</td></tr>
+          </tbody></table>
+          <p>Dial <code>*120* [country code] [area code] [mobile no.] #</code></p>
+          <h4>Messages</h4>
+          <table><thead><tr><th></th><th>Price/unit</th></tr></thead><tbody><tr><td>SMS</td><td>RM 0.50</td></tr></tbody></table>
+        </div>
+      </div>
+      <p><a href={more} target="_blank" rel="noopener">View More Roaming Packages</a></p>
+    </div>
+  </section>
+  <section class="alt">
+    <div class="wrap">
+      <h2>Roaming Pass For Singapore</h2>
+      <div class="grid g3">
+        <div class="card"><h3>1-Day Calls and SMS Pass</h3><div class="price">RM 18</div>
+          <ul class="ticks"><li>Unlimited Calls and SMS</li><li>Unlimited calls (outgoing and incoming) and SMS in visiting country</li><li>Unlimited calls (outgoing and incoming) and SMS from Malaysia</li><li>Valid in ASEAN countries</li></ul>
+          <p>USSD Code: <code>*118*3*2#</code></p></div>
+        <div class="card"><h3>1-Day Internet Pass</h3><div class="price">RM 38</div>
+          <ul class="ticks"><li>1GB <small>(500MB)</small></li><li>Auto subscription</li><li>Over 160 countries worldwide</li><li>Add-on available: 1GB Internet</li></ul>
+          <p>USSD Code: <code>*118*3*1#</code></p></div>
+        <div class="card"><h3>7-Day 3-in-1 Pass</h3><div class="price">RM 138</div>
+          <ul class="ticks"><li>6GB <small>(3GB)</small> Internet</li><li>Unlimited calls (outgoing and incoming) and SMS in visiting country</li><li>Unlimited calls (outgoing and incoming) and SMS from Malaysia</li><li>Over 30 countries worldwide</li></ul>
+          <p>USSD Code: <code>*118*3*3#</code></p></div>
+      </div>
+      <p><a href={more} target="_blank" rel="noopener">View More Roaming Packages</a></p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <h2>How to Subscribe</h2>
+      <div class="grid g3">
+        <div class="card"><img src="/images/icon_app-1.svg" alt="" width="56" /><h4>CelcomLife App</h4><p>Download brand new Celcom Life App to Subscribe.</p></div>
+        <div class="card"><img src="/images/icon_ussd.svg" alt="" width="56" /><h4>USSD</h4><p>Dial <code>*118#</code> from your device to subscribe</p></div>
+        <div class="card"><img src="/images/icon_sms_0-1.svg" alt="" width="56" /><h4>SMS</h4><p>Send [keyword] to 28882 to subscribe</p></div>
+      </div>
+    </div>
+  </section>
+  <WhatsAppCta />
+</Base>

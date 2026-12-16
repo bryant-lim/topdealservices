@@ -1,0 +1,4 @@
+---
+const { items } = Astro.props as { items: string[] };
+---
+<div class="logos">{items.map((i) => { const [f, a] = i.split(':'); return <img src={`/images/${f}`} alt={a} loading="lazy" />; })}</div>

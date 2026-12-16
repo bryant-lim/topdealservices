@@ -1,0 +1,46 @@
+---
+import { nav, site } from '../data/site';
+const path = Astro.url.pathname;
+---
+<header class="top">
+  <div class="wrap bar">
+    <a href="/" class="logo"><img src="/images/logo.png" alt={site.name} height="48" /></a>
+    <input type="checkbox" id="m" class="tg" aria-label="Toggle menu" />
+    <label for="m" class="burger" aria-hidden="true">☰</label>
+    <nav aria-label="Main menu">
+      <ul>
+        {nav.map((i) => (
+          <li class={i.children ? 'has' : ''}>
+            {i.children ? (
+              <>
+                <span class:list={['link', { on: i.children.some((c) => c.href === path) }]} tabindex="0">{i.label} ▾</span>
+                <ul class="sub">{i.children.map((c) => <li><a href={c.href} class:list={{ on: c.href === path }}>{c.label}</a></li>)}</ul>
+              </>
+            ) : (
+              <a href={i.href} class:list={['link', { on: i.href === path }]}>{i.label}</a>
+            )}
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</header>
+<style>
+  .top{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:10}
+  .bar{display:flex;align-items:center;justify-content:space-between;min-height:72px}
+  .logo img{display:block;height:48px;width:auto}
+  nav ul{list-style:none;margin:0;padding:0;display:flex;gap:6px}
+  .link,.sub a{display:block;padding:10px 14px;color:var(--navy);text-decoration:none;font-weight:600;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;cursor:pointer}
+  .link:hover,.link.on,.sub a.on,.sub a:hover{color:var(--blue)}
+  .has{position:relative}
+  .sub{display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid var(--line);border-radius:8px;min-width:220px;flex-direction:column;gap:0;box-shadow:0 8px 24px rgba(10,37,64,.1)}
+  .has:hover .sub,.has:focus-within .sub{display:flex}
+  .tg,.burger{display:none}
+  @media(max-width:860px){
+    .burger{display:block;font-size:1.8rem;cursor:pointer;color:var(--navy)}
+    nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line)}
+    .tg:checked ~ nav{display:block}
+    nav ul{flex-direction:column;padding:8px 20px}
+    .sub{display:flex;position:static;border:0;box-shadow:none;padding-left:12px}
+  }
+</style>

@@ -1,0 +1,22 @@
+<script>
+  document.querySelectorAll<HTMLFormElement>('form[data-api]').forEach((form) => {
+    const msg = form.querySelector<HTMLElement>('.msg')!;
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+      btn.disabled = true;
+      msg.className = 'msg';
+      try {
+        const res = await fetch(form.dataset.api!, { method: 'POST', body: new FormData(form) });
+        const j = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(j.error || 'Something went wrong');
+        form.reset();
+        msg.textContent = 'Thank you! Your message has been sent.';
+        msg.className = 'msg ok';
+      } catch (err) {
+        msg.textContent = (err as Error).message + ' — please email us directly.';
+        msg.className = 'msg err';
+      } finally { btn.disabled = false; }
+    });
+  });
+</script>

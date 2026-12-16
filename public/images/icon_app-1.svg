@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.2 (57519) - http://www.bohemiancoding.com/sketch -->
+    <title>Celcom</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="100%" y1="100%" x2="4.54375%" y2="3.76920915%" id="linearGradient-1">
+            <stop stop-color="#199BDB" offset="0%"></stop>
+            <stop stop-color="#20D3D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Celcom" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="Mask" fill="url(#linearGradient-1)" x="6" y="6" width="36" height="36" rx="3"></rect>
+        <path d="M24.8501,19.415 C26.6411,19.391 28.3691,20.08 29.6501,21.332 L32.9271,17.824 C29.9121,14.698 25.3261,13.667 21.2641,15.202 C17.2011,16.737 14.4431,20.544 14.2501,24.883 C14.2501,31.727 19.0581,35.491 24.6621,35.491 C26.9811,35.575 29.2821,35.06 31.3441,33.994 C31.8211,33.682 32.0721,33.12 31.9851,32.557 L31.9851,29.768 C30.2541,30.634 28.3511,31.103 26.4161,31.145 C22.8061,31.145 19.8961,29.271 19.8961,24.883 C19.8961,21.837 21.9931,19.415 24.8501,19.415" id="Fill-3" fill="#FFFFFF"></path>
+    </g>
+</svg>

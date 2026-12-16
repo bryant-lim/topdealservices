@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import FormScript from '../components/FormScript.astro';
+const team = [
+  { n: 'Staven', img: 'Staven.png', wa: 'https://goo.gl/6gHQdS', q: '“ Your matters, our priority “', d: 'A guarantee good service is always our main objective to retaining our customers' },
+  { n: 'Sherine', img: 'Sherine.png', wa: 'https://goo.gl/sH1nLU', q: '“Never regret for asking what you need, if you don’t ask, the answer will always be NO”' },
+  { n: 'Seow Ying', img: 'Seow-Ying.png', wa: 'https://goo.gl/BGwvED', q: '“Hard is what make you great”', d: 'Life is hard and it’s suppose to be hard , if it’s easy, every one would able to do it. Hard is what make you great. Lets begin from hardest and enjoy the moments.' },
+  { n: 'Kin Mun', img: 'Kin-Mun.png', wa: 'https://bit.ly/2X2VE06', q: '“Positive Sales & Service Culture”', d: 'Positive mindset Definitely will lead us to Success Road' },
+  { n: 'Sheryn Lew', img: 'Sheryn-Lew.png', wa: 'https://bit.ly/2V3Xg7w', q: '“ Great things never come from comfort zone”', d: 'Stay Aggressive and Stay Hunger' },
+  { n: 'Michelle', img: 'Michelle.png', wa: 'https://bit.ly/3bLQV7d', q: '“ Difficult road will lead you to beautiful destination”', d: 'Work More , Less Complaint' },
+  { n: 'Alice Lai', img: 'Alice-Lai.png', wa: 'https://bit.ly/3e1gymx', q: '“ You have to fight through some bad days to earn the best days of your life”' },
+];
+---
+<Base title="Contact Us" heading="Contact Us" sub="Management Team">
+  <section>
+    <div class="wrap">
+      <h2>Know Me?</h2>
+      <p>Click My Head Photo to Start A Conversation With Me</p>
+      <div class="grid g4">
+        {team.map((t) => (
+          <div class="card person">
+            <a href={t.wa} target="_blank" rel="noopener" title="Chat with Dealer"><img src={`/images/${t.img}`} alt={t.n} loading="lazy" /></a>
+            <h4 style="margin-top:12px">{t.n}</h4>
+            <blockquote>{t.q}</blockquote>
+            {t.d && <p>{t.d}</p>}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="alt">
+    <div class="wrap">
+      <span class="eyebrow">Talk to us</span>
+      <h2>Drop us message</h2>
+      <form class="f" data-api="/api/contact">
+        <div class="row">
+          <label>First Name<input name="first_name" required /></label>
+          <label>Last Name<input name="last_name" required /></label>
+        </div>
+        <div class="row">
+          <label>Email<input type="email" name="email" required /></label>
+          <label>Contact Number<input type="tel" name="phone" /></label>
+        </div>
+        <label>Subject<input name="subject" required /></label>
+        <label>Your Message<textarea name="message" rows="6" required></textarea></label>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <button class="btn" type="submit">Submit Form</button>
+        <div class="msg" role="status"></div>
+      </form>
+    </div>
+  </section>
+  <FormScript />
+</Base>

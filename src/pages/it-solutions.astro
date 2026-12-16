@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import WhatsAppCta from '../components/WhatsAppCta.astro';
+import Brands from '../components/Brands.astro';
+const svc = [
+  { img: 'Relocation.jpg', t: 'Relocation', d: 'We provide consultation in cloud infrastructure design, deployment service & integration services. Our focus areas are:', l: ['Evaluation, Documentation, and Planning', 'Project Management', 'Professional De-Installation and Packing', 'Equipment Shipping', 'End-to-End Equipment Insurance'] },
+  { img: 'System-Storage.jpg', t: 'System & Storage', d: 'We provide consultation in system, storage deployment and support services. Our focus areas are:', l: ['Physical to Virtual Strategy and Migration Plan', 'System Virtualization Design and Implementation', 'Systems and Storage Integration and Implementation', 'System and Storage Virtualization and Migration', 'System and Storage Support'] },
+  { img: '3rd-Party-Support.jpg', t: '3rd-Party Support', d: 'We provide consultation in network and security infrastructure deployment and services support. Our focus areas are:', l: ['System and Storage Hardware Support', 'Network switches hardware Support', 'Periodically Preventive Maintenance', '24 x 7 and 8 x 5 Support', 'Firmware and Hardware Upgrade'] },
+];
+---
+<Base title="IT Solutions" heading="Complete IT Solutions Suite" sub="Let Us Accelerate Your Business with Our Professionals">
+  <section>
+    <div class="wrap">
+      <img src="/images/Product-Main.jpg" alt="IT solutions" style="margin-bottom:24px" />
+      <h2>Our Services</h2>
+      <p>We offer a wide-array of hardware’s and system supports, Deployment and Technical Support (24x7/8x5) for your infrastructure. We helps you to maximize your system uptime, resolve technical issue within the SLA with our expertise.</p>
+      <p>Furthermore, we provide periodically preventive and corrective maintenance to minimize the risk of the expected outage of your infrastructure.</p>
+      <div class="grid g3" style="margin-top:24px">
+        {svc.map((s) => (
+          <div class="card"><img src={`/images/${s.img}`} alt={s.t} loading="lazy" /><h3 style="margin-top:16px">{s.t}</h3><p>{s.d}</p><ul class="ticks">{s.l.map((x) => <li>{x}</li>)}</ul></div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="alt">
+    <div class="wrap">
+      <h2>Accelerate your business with a single platform for all your apps, data, and cloud services.</h2>
+      <p>Top Deal also provides Recovery as a service (RaaS), for protecting an application/ Infrastructure to ensure customer data is protected with cost-effective &amp; High RPO &amp; RTO. With our Cloud Disaster Recovery experience, We have empowered clients with a perfect data backup/restore data services to let customers have high assurance on their data. Our RaaS is a simplified, cost-effective enterprise managed cloud disaster recovery service in Malaysia that ensures business continuity in times of disaster. We have a complete suite of managed cloud disaster recovery services in Malaysia that protect your critical data and systems. In the event of unforeseen circumstances, we are able to minimize downtime and disruption to your business operations.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <h2>Brands We Carry</h2>
+      <p>We partner with some of the IT brands in the world namely Alibaba Cloud, Nutanix, Cisco, Commvault, Diamanti, MSI, Microsoft, Huawei, Lenovo, Kaspersky, to provide the best of breed solutions and offerings that meets the customers’ needs</p>
+      <Brands items={['Alibaba-Cloud.png:Alibaba Cloud', 'cisco.png:Cisco', 'Commvault.png:Commvault', 'Diamanti.png:Diamanti', 'Huawei.png:Huawei', 'MSI.png:MSI', 'Nutanix.png:Nutanix', 'Kaspersky.png:Kaspersky', 'Microsoft.png:Microsoft', 'Lenovo.png:Lenovo', 'DellEMC-DRAAS.jpeg:Dell EMC', 'HPE-DRAAS.jpeg:HPE', 'Nutanix-DRAAS.jpeg:Nutanix']} />
+    </div>
+  </section>
+  <WhatsAppCta />
+</Base>

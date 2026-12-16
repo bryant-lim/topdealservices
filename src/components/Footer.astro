@@ -1,0 +1,27 @@
+---
+import { site } from '../data/site';
+---
+<section class="alt contact">
+  <div class="wrap grid g2">
+    <div>
+      <h3>{site.contactPerson.name}</h3>
+      <p>{site.address.join(' ')}</p>
+      <p><a href={site.directions} target="_blank" rel="noopener">Click here for Direction</a></p>
+      <p>{site.phones.map((p, i) => <><a href={p.href}>{p.label}</a>{i < site.phones.length - 1 ? ' / ' : ''}</>)}</p>
+      <p><a href={`mailto:${site.contactPerson.email}`}>{site.contactPerson.email}</a></p>
+    </div>
+    <div>
+      <h3>{site.company}</h3>
+      <p>{site.address.map((l) => <>{l}<br /></>)}</p>
+      <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p>{site.phones.map((p, i) => <><a href={p.href}>{p.label}</a>{i < site.phones.length - 1 ? ' / ' : ''}</>)}</p>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">© 2021 TopDeal Communications. All Rights Reserved. · <a href={site.webmail}>Employee Login</a></div>
+</footer>
+<style>
+  footer{background:var(--navy);color:#c8d6ea;padding:20px 0;font-size:.9rem;text-align:center}
+  footer a{color:#fff}
+</style>

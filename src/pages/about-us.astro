@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+const standards = [
+  ['Sense of Integrity', 'We act in sincere way and do thing right. We treat people equally regardless of different position, titles, ages or others type of distinctions, always treat others with sincerity and respect, acting ethically, consistently, and in a trustworthy manner.'],
+  ['Sharing', 'We work under team instead of individual. Hence, an open up of opinions / ideas sharing, brain storming sessions among team is a MUST for continuous improvement of company. Feedback from customer & supplies is important to us. Never stop sharing and continue in learning.'],
+  ['Solution', 'We do more than just provides mobile corporate. We are bringing in more suitable business integrated solutions to help customer grow their business.'],
+  ['Sustain', 'Our well-established procedures and educated sales team guarantee that the excellent quality of our service remain excellent over along the duration of our customer engagement.'],
+  ['Strong Working Culture', 'We achieve superior results through a continuous learning, great performance culture where individual & team contributions are valued and being recognized which it makes people different.'],
+];
+const it = [
+  ['Relocation Services', 'We provide consulting in data center and server relocation services.'],
+  ['System & Storage Integration', 'We provide consulting in system, storage implementation and support services.'],
+  ['3rd Party Hardware Support', 'We provide third party hardware support services support.'],
+];
+---
+<Base title="About Us" heading="About Us" sub="TopDeal Communications Sdn Bhd">
+  <section>
+    <div class="wrap">
+      <h2>TopDeal Communications Sdn Bhd</h2>
+      <p>TopDeal Communications Sdn Bhd has been established just at year 2017 and formed by a young energized team, Staven &amp; Sherine after 7 years experiences in Telecommunication Industry. It is a telecommunication solution service provider. We are proud to say that hundred of customers have been beneficial from the solutions provided by us. And coming there are more and counting …</p>
+      <h2>Company Standards</h2>
+      <p>We are promoting a base foundation of personal and professional integrity. We hold ourselves to standard of ethics behavior that can go well beyond legal minimums, we never compromise these standards and never ask any of our member to do so either. We take it to ourselves, team and company because success without integrity is equally to meaningless.</p>
+      <p>The follow components provide guidance to ensure we able to meet our higher standards and conduct business in right way, which is “Winning with integrity”. We want all of our members, our team, customer &amp; supplies to understand that they can believe what we say and trust what we do.</p>
+    </div>
+  </section>
+  <section class="alt">
+    <div class="wrap grid g3">
+      <div class="card"><h4>Our Vision</h4><p>To be the TOP Elite Business Partner in the nation.</p></div>
+      <div class="card"><h4>Our Mission in Year 2018</h4><ul class="ticks"><li>To be the TOP 5 dealers,</li><li>Build up a well trained team with 8 head counts (with professionalism)</li></ul></div>
+      <div class="card"><h4>Our Value</h4><ul class="ticks"><li>Conduct business in an ethical manner.</li><li>Provide best business experiences to our clients &amp; guaranteed after sales service.</li><li>Assist our team member to grow their career.</li></ul></div>
+    </div>
+    <div class="wrap grid g2" style="margin-top:24px">
+      <img src="/images/about-us-1.jpeg" alt="TopDeal team" loading="lazy" />
+      <img src="/images/about-us.jpeg" alt="TopDeal office" loading="lazy" />
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <h2>Our standards has includes several key components &amp; characteristics as below</h2>
+      <div class="grid g3">
+        {standards.map(([t, d]) => <div class="card"><h4>{t}</h4><p>{d}</p></div>)}
+      </div>
+      <p style="margin-top:24px"><strong>All of us regardless grade level, position or geographic location – should base our daily actions and conduct on these standards, which support out ultimate success.</strong></p>
+    </div>
+  </section>
+  <section class="alt">
+    <div class="wrap">
+      <h2>Complete IT Solutions for Secure Infrastructure &amp; Environment</h2>
+      <div class="grid g3">{it.map(([t, d]) => <div class="card"><h4>{t}</h4><p>{d}</p></div>)}</div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap" style="text-align:center">
+      <h2>Awards</h2>
+      <img src="/images/trophy.png" alt="Trophy" width="96" loading="lazy" />
+      <h4>2018</h4>
+      <p>TOP 10 CELCOM BUSINESS PARTNER (Excellent Service Award)</p>
+    </div>
+  </section>
+</Base>
