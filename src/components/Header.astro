@@ -33,14 +33,15 @@ const path = Astro.url.pathname;
   .link,.sub a{display:block;padding:10px 14px;color:var(--navy);text-decoration:none;font-weight:600;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;cursor:pointer}
   .link:hover,.link.on,.sub a.on,.sub a:hover{color:var(--blue)}
   .has{position:relative}
-  .sub{display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid var(--line);border-radius:8px;min-width:220px;flex-direction:column;gap:0;box-shadow:0 8px 24px rgba(10,37,64,.1)}
-  .has:hover .sub,.has:focus-within .sub{display:flex}
+  nav ul.sub{display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid var(--line);border-radius:8px;min-width:220px;flex-direction:column;gap:0;box-shadow:0 8px 24px rgba(10,37,64,.1)}
+  .has:hover ul.sub,.has:has(:focus-visible) ul.sub{display:flex}
+  .link:focus{outline:none}.link:focus-visible{outline:2px solid var(--blue)}
   .tg,.burger{display:none}
-  @media(max-width:860px){
+  @media(max-width:1100px){
     .burger{display:block;font-size:1.8rem;cursor:pointer;color:var(--navy)}
     nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line)}
     .tg:checked ~ nav{display:block}
     nav ul{flex-direction:column;padding:8px 20px}
-    .sub{display:flex;position:static;border:0;box-shadow:none;padding-left:12px}
+    nav ul.sub{display:flex;position:static;border:0;box-shadow:none;padding-left:12px}
   }
 </style>
