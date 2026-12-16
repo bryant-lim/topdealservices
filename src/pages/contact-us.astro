@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import FormScript from '../components/FormScript.astro';
 const team = [
   { n: 'Staven', img: 'Staven.png', wa: 'https://goo.gl/6gHQdS', q: '“ Your matters, our priority “', d: 'A guarantee good service is always our main objective to retaining our customers' },
   { n: 'Sherine', img: 'Sherine.png', wa: 'https://goo.gl/sH1nLU', q: '“Never regret for asking what you need, if you don’t ask, the answer will always be NO”' },
@@ -28,26 +27,4 @@ const team = [
       </div>
     </div>
   </section>
-  <section class="alt">
-    <div class="wrap">
-      <span class="eyebrow">Talk to us</span>
-      <h2>Drop us message</h2>
-      <form class="f" data-api="/api/contact">
-        <div class="row">
-          <label>First Name<input name="first_name" required /></label>
-          <label>Last Name<input name="last_name" required /></label>
-        </div>
-        <div class="row">
-          <label>Email<input type="email" name="email" required /></label>
-          <label>Contact Number<input type="tel" name="phone" /></label>
-        </div>
-        <label>Subject<input name="subject" required /></label>
-        <label>Your Message<textarea name="message" rows="6" required></textarea></label>
-        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
-        <button class="btn" type="submit">Submit Form</button>
-        <div class="msg" role="status"></div>
-      </form>
-    </div>
-  </section>
-  <FormScript />
 </Base>

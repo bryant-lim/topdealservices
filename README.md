@@ -15,8 +15,8 @@ Dashboard → Workers & Pages → Create → Pages → Connect to Git → `bryan
 
 Then add the custom domain `topdealservices.com.my` under the project's Custom domains.
 
-## Forms (contact + careers)
-`functions/api/*.ts` are Cloudflare Pages Functions that send mail via Resend.
+## Careers form
+`functions/api/careers.ts` is a Cloudflare Pages Function that send mail via Resend.
 Set in Pages → Settings → Variables and Secrets: `RESEND_API_KEY`, `MAIL_TO`, `MAIL_FROM`.
 
 ## Content
